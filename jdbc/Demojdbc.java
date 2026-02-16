@@ -10,7 +10,7 @@ public class Demojdbc {
 
 	public static void main(String[] args) throws ClassNotFoundException, SQLException {
 		String url="jdbc:mysql://localhost:3306/studentsdb"; 
-//		String url1="oracle:jdbc:thin:@localhost:1521:xe";   jar file oracle 
+//		String url1="oracle:jdbc:thin:@localhost:1521:xe";   
 		String user="root";
 		String pass="Vaibhav@123";
 		String sql="Select* from students";
@@ -21,13 +21,7 @@ public class Demojdbc {
 	
 		
 		
-//		try {
-//			Class.forName("com.mysql.cj.jdbc.Driver");
-//			System.out.println("vaibhav");
-//		} catch (ClassNotFoundException e) {
-//			// TODO Auto-generated catch block
-//			e.printStackTrace();
-//		}
+
 //		
 		
 		  //Established the connection
